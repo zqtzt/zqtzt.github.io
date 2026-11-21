@@ -22,7 +22,7 @@ redirect_from:
       <span>Marine Governance</span>
     </div>
     <div class="observatory-actions">
-      <a class="observatory-button observatory-button--primary" href="http://www.ocean.iap.ac.cn/pages/dataV/dataV.html?navAnchor=dataV">Dashboard</a>
+      <a class="observatory-button observatory-button--primary" href="https://zqtzt.github.io/compound-cids-dashboard/">Dashboard</a>
     </div>
   </div>
 
@@ -47,13 +47,40 @@ redirect_from:
   <div class="featured-research__links">
     <a href="https://www.nature.com/articles/s41558-025-02484-x" data-tooltip="Paper: Open the Nature Climate Change article page.">Paper</a>
     <a href="/files/2025-Tan-Compound-NCC.pdf" data-tooltip="📕 PDF: This paper could be downloaded here.">PDF</a>
-    <a href="http://www.ocean.iap.ac.cn/pages/dataV/dataV.html?navAnchor=dataV" data-tooltip="🎥 Dashboard: A dashboard is available here to enable the climate scientists and climate policy-makers to check the dynamic evolution (since 1985) and current state of the simultaneous change in the global ocean.">Dashboard</a>
-    <a href="http://www.ocean.iap.ac.cn/ftp/cheng/Compound_CIDs/" data-tooltip="📊 Dataset: The IAP Compound climatic impact-drivers (CIDs) monitoring dataset (version 0.1) can be accessed here. This dataset provides the time of emergence (ToE) for individual CIDs (temperature, salinity, dissolved oxygen, and surface pH) and their compound changes estimation from 1980 to 2023 at 1-degree box from 0-1000m in the global ocean. A backup link to download this dataset is here.">Dataset</a>
+    <a href="https://zqtzt.github.io/compound-cids-dashboard/" data-tooltip="🎥 Dashboard: Explore annual compound ocean change maps from 1990 to 2025, switch ocean layers, and compare emergence and exposure.">Dashboard</a>
+    <a href="http://www.ocean.iap.ac.cn/ftp/cheng/Compound_CIDs/" data-tooltip="📊 Dataset: Download the IAP Compound climatic impact-drivers (CIDs) monitoring dataset (v1.1), with annual individual and compound emergence and exposure assessments from 1980 to 2025 on a 1-degree global grid for the surface, 0–200 m, and 200–1000 m layers.">Dataset</a>
     <a href="http://www.ocean.iap.ac.cn/ftp/cheng/Compound_CIDs/dynamic_video/" data-tooltip="▶️ Video: an evolution of the changing compound CIDs (ToE and its exposure) from 1980 to 2023 can be reached here.">Video</a>
     <a href="http://www.ocean.iap.ac.cn/ftp/cheng/Compound_CIDs/script_demo/" data-tooltip="🐍 Codes: The codes to reproduce the key figures (Figure 2 and Figure 3 of Tan et al., 2025) can be accessed via the IAP ocean’s team website.">Figure Code</a>
     <a href="https://github.com/zqtzt/Compound_ocean_climate_change/tree/main/demo_individual_ToE" data-tooltip="🐍 Codes: Demo codes of the calculation of time-of-emergence (ToE) using the temperature gridded product can be reached in the GitHub repository.">ToE Demo</a>
     <a href="https://github.com/zqtzt/Compound_ocean_climate_change" data-tooltip="♻️ The GitHub repository also provides more information on the datasets, codes, and demos of the IAP Compound CIDs monitoring dataset. All future updates will be upload to my GitHub repository and IAP ocean’s team website.">GitHub</a>
   </div>
+</section>
+
+<section class="updates-list news-feed" id="news" aria-labelledby="news-title">
+  <p class="observatory-kicker">Recent updates</p>
+  <h2 id="news-title">News</h2>
+  <article>
+    <p class="updates-list__date"><time datetime="2026-10-30">30 October 2026</time> · EGUsphere preprint</p>
+    <h3><a href="https://doi.org/10.5194/egusphere-2026-6568">Observed substantial South Atlantic Upper-Ocean Water Mass changes over the past 45 years</a></h3>
+    <p>Our new EGUsphere preprint examines 45 years of temperature–salinity changes in South Atlantic upper-ocean water masses and identifies the physical processes shaping their evolution.</p>
+    <p class="news-feed__doi"><a href="https://doi.org/10.5194/egusphere-2026-6568">https://doi.org/10.5194/egusphere-2026-6568</a></p>
+  </article>
+  <article>
+    <p class="updates-list__date"><time datetime="2026-11-11">11 November 2026</time> · EGUsphere preprint</p>
+    <h3><a href="https://doi.org/10.5194/egusphere-2026-6750">Benchmark-based assessments of best-practice automatic quality control for ocean salinity in-situ observations</a></h3>
+    <p>Our new EGUsphere preprint benchmarks automatic quality control for ocean salinity observations and identifies three best-practice schemes that balance error detection and retention of valid measurements.</p>
+    <p class="news-feed__doi"><a href="https://doi.org/10.5194/egusphere-2026-6750">https://doi.org/10.5194/egusphere-2026-6750</a></p>
+  </article>
+  <article>
+    <p class="updates-list__date"><time datetime="2025-05-30">30 May 2025</time> · Dataset release</p>
+    <h3><a href="https://doi.org/10.1038/s41597-025-05172-9">CODC-S salinity dataset published in <em>Scientific Data</em></a></h3>
+    <p>CODC-S brings together more than 11 million quality-controlled salinity profiles from 1940–2023 for ocean and climate research. The dataset is freely available through IAP Ocean.</p>
+    <div class="publication-card__links">
+      <a href="http://www.ocean.iap.ac.cn/ftp/cheng/CODCv2_Insitu_T_S_database/">Download data</a>
+      <a href="https://doi.org/10.1038/s41597-025-05172-9">Read paper</a>
+      <a href="{{ '/datasets/' | relative_url }}#codc-s">Dataset details</a>
+    </div>
+  </article>
 </section>
 
 <section class="research-themes" aria-labelledby="research-themes-title">
@@ -96,15 +123,15 @@ redirect_from:
   <div class="data-tools__grid">
     <a href="http://www.ocean.iap.ac.cn/ftp/cheng/Compound_CIDs/">
       <span>Dataset</span>
-      <strong>IAP Compound CIDs monitoring dataset (v1.0)</strong>
-      <small>ToE for individual and compound CIDs from 1980 to 2023.</small>
+      <strong>IAP Compound CIDs monitoring dataset (v1.1)</strong>
+      <small>Annual individual and compound emergence and exposure assessments, 1980–2025.</small>
     </a>
     <a href="http://www.ocean.iap.ac.cn/ftp/cheng/CODCv2_Insitu_T_S_database/">
       <span>Dataset</span>
       <strong>CODC-S global ocean salinity profiles dataset</strong>
       <small>Quality-controlled global in-situ salinity profiles since the 1940s.</small>
     </a>
-    <a href="http://www.ocean.iap.ac.cn/pages/dataV/dataV.html?navAnchor=dataV">
+    <a href="https://zqtzt.github.io/compound-cids-dashboard/">
       <span>Dashboard</span>
       <strong>Dynamic global ocean compound change monitor</strong>
       <small>Interactive access for climate scientists and policy makers.</small>
@@ -119,18 +146,6 @@ redirect_from:
   <p>Currently, I am a post-doc investigator at Department of Geosciences (Laboratoire de Météorologie Dynamique), École Normale Supérieure (ENS), Université Paris Sciences et Lettres (PSL) since Feb 2025 (Advisors: Prof. <a href="https://scholar.google.com/citations?user=G0VWQsEAAAAJ&hl=en&oi=ao">Sabrina Speich</a> and Prof. <a href="https://scholar.google.com/citations?hl=en&user=MOA44_QAAAAJ&view_op=list_works&citft=1&email_for_op=tanzhetao19%40gmail.com&gmla=ANZ5fUMCfnT0QzegPfpwdSM8RTwmvgcly_vn8BGejH4rmU1Of-MumLFms-ETRhY1xK-ipXE4bAujtWHrnT0gHGX6x-TkNZ7TUvFCiLFUEWAQOK4MSt1sXRkUJ6zLnyMonkEvMv5ipIXvz7IwgQpC9FC-LUb8V0sQIJKnSLeJp8f4zcAxA7nGa3lv36445VhggyYrwLcJ3oDXHybZk9I6EU8X2xpDSXZFkpWaWQuR6K_9nQ1p">Elaine McDonagh</a>), working for Ice sheet impacts on global ocean circulation (WP5) of the OCEAN:ICE project funded by Horizon Europe.</p>
   <p>My research themes encompass operational oceanography, physical oceanography, and climate adaptation. Particularly, <strong>I mainly focused on the study of climate impact-drivers</strong> which connect physical ocean changes to broader climate impacts and marine governance (MPAs, BBNJ etc.). I constructed and utilized several ocean <em>in-situ</em> observational data products to identify climate hot spot regions and developed frameworks and tools to assess these impacts in different ocean sectors and ocean domains.</p>
   <p>Besides, <strong>I am the member of International Quality Controlled Ocean Database (IQuOD).</strong> I specialize in ocean data processing and analysis, significantly improving the quality of ocean observational data through open-source tools, data validation, quality control, XBT bias correction schemes, duplicate checking, and statistical analysis of climate data trends and variations.</p>
-</section>
-
-<section class="updates-list" aria-labelledby="updates-list-title">
-  <p class="observatory-kicker">Recent updates</p>
-  <h2 id="updates-list-title">News in Tan et al., 2025, <em>Scientific Data</em></h2>
-  <article>
-    <p class="updates-list__date">2025 · Dataset release</p>
-    <h3>The global in-situ salinity profiles dataset since the 1940s was published in <em>Scientific Data</em> and is now freely available.</h3>
-    <p><strong>Dataset:</strong> CODC-S can be downloaded via <a href="http://www.ocean.iap.ac.cn/ftp/cheng/CODCv2_Insitu_T_S_database/">IAP Ocean</a>.</p>
-    <p>The second version (v2.1) of the CODC Global Ocean Temperature and Salinity Profile Science Database was led by the Institute of Atmospheric Physics, Chinese Academy of Sciences, in collaboration with the Institute of Oceanology, Chinese Academy of Sciences, the Computer Network Information Center, Chinese Academy of Sciences, and other organizations. It contains 18,472,149 temperature profiles and <strong>11,273,326 salinity profiles</strong> from January 1940 to November 2024.</p>
-    <p><strong>Citation:</strong> <u>Tan Z</u>, Zhu Y, Cheng L, Gouretski V, Pan Y, Yuan H, Wang Z, Li G, Song X, Zhang B, Bao S, Li Y, Zhu J. 2025. CODC-S: A quality-controlled global ocean salinity profiles dataset. <em>Scientific Data</em>, 12: 917. <a href="https://doi.org/10.1038/s41597-025-05172-9">https://doi.org/10.1038/s41597-025-05172-9</a></p>
-  </article>
 </section>
 
 <section class="contact-observatory" aria-labelledby="contact-observatory-title">

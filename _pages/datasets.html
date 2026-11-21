@@ -1,0 +1,117 @@
+---
+layout: single
+title: "Datasets"
+permalink: /datasets/
+author_profile: true
+excerpt: "Open ocean datasets: IAP Compound CIDs monitoring data and CODC-S quality-controlled salinity profiles."
+---
+
+<div class="dataset-catalogue">
+  <div class="dataset-catalogue__intro">
+    <p class="observatory-kicker">Ocean observations &amp; climate indicators</p>
+    <p>Download indicators of compound ocean climate change and quality-controlled salinity profiles, with examples and links to the underlying research.</p>
+    <nav class="dataset-index" aria-label="Datasets on this page">
+      <a href="#iap-compound-cids">IAP Compound CIDs <span>v1.1</span></a>
+      <a href="#codc-s">CODC-S salinity profiles</a>
+    </nav>
+  </div>
+
+  <article class="dataset-card" id="iap-compound-cids" aria-labelledby="iap-compound-cids-title">
+    <header class="dataset-card__header">
+      <p class="dataset-card__eyebrow"><span>Dataset 01</span><span class="dataset-card__version">v1.1</span></p>
+      <h2 id="iap-compound-cids-title">IAP Compound CIDs monitoring dataset</h2>
+      <p class="dataset-card__subtitle">Tracking individual and compound ocean climate change</p>
+    </header>
+
+    <div class="dataset-card__layout">
+      <figure class="dataset-figure">
+        <a href="{{ '/images/NCC-Tan-2.png' | relative_url }}" aria-label="View the full-size compound ocean emergence figure">
+          <img src="{{ '/images/NCC-Tan-2.png' | relative_url }}" alt="Global maps of compound climate-driver emergence at the surface, 0–200 m, and 200–1000 m, with a color legend for warming, salinity changes, and deoxygenation" width="6010" height="5814" decoding="async">
+        </a>
+        <figcaption>Paper example: compound emergence across three ocean layers, assessed through 2023. Source: <a href="https://www.nature.com/articles/s41558-025-02484-x#Fig2">Tan et al., <em>Nature Climate Change</em> (2026), Fig. 2</a>. Click the figure to enlarge.</figcaption>
+      </figure>
+
+      <div class="dataset-card__description">
+        <p class="dataset-card__summary">IAP Compound CIDs combines physical and biogeochemical ocean observations to describe when persistent climate signals emerge from natural variability and where multiple changes occur together. The framework connects ocean temperature, salinity, dissolved oxygen, and surface pH through time-of-emergence and exposure indicators, helping readers examine the intensity, duration, and magnitude of compound changes. The associated paper assesses the global upper 1,000 m using three depth layers: the surface, 0–200 m, and 200–1,000 m. The current NetCDF files provide temperature, salinity, and dissolved oxygen indicators. Version 1.1 covers annual assessments from 1980–2025; the paper’s mapped assessment covers 1980–2023.</p>
+
+        <dl class="dataset-facts">
+          <div><dt>Current release</dt><dd>v1.1 · 1980–2025</dd></div>
+          <div><dt>Current variables</dt><dd>Temperature · salinity · dissolved oxygen</dd></div>
+          <div><dt>Horizontal grid</dt><dd>1° × 1° · global ocean</dd></div>
+          <div><dt>Ocean layers</dt><dd>Surface · 0–200 m · 200–1000 m</dd></div>
+          <div><dt>Files</dt><dd>Annual NetCDF</dd></div>
+        </dl>
+
+        <blockquote class="dataset-excerpt" cite="https://doi.org/10.1038/s41558-025-02484-x">
+          <p>“individual and compound ocean state changes have become increasingly prominent globally”</p>
+          <cite>From the paper’s abstract · Tan et al.</cite>
+        </blockquote>
+
+        <div class="publication-card__links dataset-card__links">
+          <a class="dataset-card__download" href="http://www.ocean.iap.ac.cn/ftp/cheng/Compound_CIDs/">Download data <span aria-hidden="true">↗</span></a>
+          <a href="https://doi.org/10.1038/s41558-025-02484-x">Read paper</a>
+          <a href="https://github.com/zqtzt/Compound_ocean_climate_change">GitHub &amp; code</a>
+        </div>
+        <p class="dataset-card__citation">Tan et al. · <em>Nature Climate Change</em> 16, 58–68 (2026). <a href="https://doi.org/10.1038/s41558-025-02484-x">doi:10.1038/s41558-025-02484-x</a></p>
+      </div>
+    </div>
+
+    <section class="dataset-dashboard" aria-labelledby="dataset-dashboard-title">
+      <div class="dataset-dashboard__header">
+        <div>
+          <p class="observatory-kicker">Interactive explorer</p>
+          <h3 id="dataset-dashboard-title">Explore compound ocean change</h3>
+          <p>Browse exposure and time-of-emergence maps by year and ocean layer, and compare their coverage.</p>
+        </div>
+        <div class="publication-card__links">
+          <a href="https://zqtzt.github.io/compound-cids-dashboard/">Open Dashboard <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="dataset-figure dataset-figure--dashboard">
+        <a href="https://zqtzt.github.io/compound-cids-dashboard/" aria-label="Open the interactive IAP Compound CIDs Dashboard">
+          <img src="{{ '/images/compound-cids-dashboard-2025.png' | relative_url }}" alt="Actual IAP Compound CIDs Dashboard showing the 2025 assessment, 0–200 m exposure map, time-of-emergence maps for three ocean layers, and coverage charts" width="1600" height="1200" loading="lazy" decoding="async">
+        </a>
+        <figcaption>Live Dashboard screenshot · evaluation year 2025 · exposure layer 0–200 m; ToE maps show all three layers. Captured 21 November 2026. <a href="https://zqtzt.github.io/compound-cids-dashboard/">Open the interactive Dashboard</a>.</figcaption>
+      </figure>
+    </section>
+  </article>
+
+  <article class="dataset-card" id="codc-s" aria-labelledby="codc-s-title">
+    <header class="dataset-card__header">
+      <p class="dataset-card__eyebrow"><span>Dataset 02</span><span class="dataset-card__version">In-situ salinity</span></p>
+      <h2 id="codc-s-title">CODC-S global ocean salinity profiles dataset</h2>
+      <p class="dataset-card__subtitle">An eight-decade record of quality-controlled ocean observations</p>
+    </header>
+
+    <div class="dataset-card__layout">
+      <figure class="dataset-figure">
+        <a href="{{ '/images/SD-Tan-1.png' | relative_url }}" aria-label="View the full-size CODC-S salinity profile distribution figure">
+          <img src="{{ '/images/SD-Tan-1.png' | relative_url }}" alt="Five world maps showing the geographical distribution of CODC-S salinity profiles from 1940 to 2023, colored by instrument type" width="1516" height="1232" loading="lazy" decoding="async">
+        </a>
+        <figcaption>Salinity profile coverage by instrument and period. Source: <a href="https://www.nature.com/articles/s41597-025-05172-9#Fig5">Tan et al., <em>Scientific Data</em> (2025), Fig. 5</a>. Click the figure to enlarge.</figcaption>
+      </figure>
+
+      <div class="dataset-card__description">
+        <p class="dataset-card__summary">CODC-S is a global collection of in-situ ocean salinity profiles designed for ocean and climate research. The dataset described in the paper brings together more than 11 million profiles collected from 1940 to 2023 by instruments including shipboard CTDs, bottle casts, Argo floats, gliders, moorings, and animal-borne sensors. Its CODC-QC-S system applies 11 automated checks, with local salinity ranges that account for time, ocean flow, and topography. Monthly MATLAB and NetCDF files retain quality-control flags and observational metadata, supporting studies of salinity variability, the water cycle, and freshwater and overturning transports.</p>
+
+        <dl class="dataset-facts">
+          <div><dt>Paper coverage</dt><dd>January 1940–December 2023</dd></div>
+          <div><dt>Published archive</dt><dd>More than 11 million profiles</dd></div>
+          <div><dt>Quality control</dt><dd>11 automated checks</dd></div>
+          <div><dt>Files</dt><dd>Monthly MATLAB &amp; NetCDF</dd></div>
+        </dl>
+
+        <blockquote class="dataset-excerpt" cite="https://doi.org/10.1038/s41597-025-05172-9">
+          <p>“Changes in the global ocean salinity reflect the evolution of the global hydrological cycle.”</p>
+          <cite>From the paper’s abstract · Tan et al.</cite>
+        </blockquote>
+
+        <div class="publication-card__links dataset-card__links">
+          <a class="dataset-card__download" href="http://www.ocean.iap.ac.cn/ftp/cheng/CODCv2_Insitu_T_S_database/">Download data <span aria-hidden="true">↗</span></a>
+          <a href="https://doi.org/10.1038/s41597-025-05172-9">Read paper</a>
+        </div>
+        <p class="dataset-card__citation">Tan et al. · <em>Scientific Data</em> 12, 917 (2025). <a href="https://doi.org/10.1038/s41597-025-05172-9">doi:10.1038/s41597-025-05172-9</a></p>
+      </div>
+    </div>
+  </article>
+</div>
